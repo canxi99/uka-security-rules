@@ -1,6 +1,6 @@
 # Danh sách từ khóa tìm kiếm chặn thêm (hỗ trợ tiếng Việt có dấu & không dấu)
 # Ví dụ:
-# tải game miễn phí
-# xem phim lậu
-# haha
-# vlxx
+tải game miễn phí
+xem phim lậu
+haha
+vlxx
