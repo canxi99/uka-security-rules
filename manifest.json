@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "updatedAt": "2026-12-30",
   "lists": {
     "blockedDomains": "lists/blocked-domains.txt",
