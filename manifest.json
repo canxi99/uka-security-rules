@@ -8,9 +8,10 @@
     "whitelist": "lists/whitelist.txt"
   },
   "blockAction": {
-    "mode": "image",
+    "mode": "image_and_redirect",
     "imageUrl": "assets/warning.png",
-    "redirectUrl": "",
+    "redirectUrl": "https://uka.edu.vn/",
+    "redirectDelaySeconds": 3,
     "showImageOnly": false,
     "title": "TRUY CẬP ĐÃ BỊ CHẶN",
     "message": "Nội dung này bị hạn chế bởi quản trị viên UKA Security."
