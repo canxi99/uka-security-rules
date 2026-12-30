@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-30",
+  "lists": {
+    "blockedDomains": "lists/blocked-domains.txt",
+    "blockedKeywords": "lists/blocked-keywords.txt",
+    "blockedApps": "lists/blocked-apps.txt",
+    "whitelist": "lists/whitelist.txt"
+  },
+  "blockAction": {
+    "mode": "image",
+    "imageUrl": "assets/warning.png",
+    "redirectUrl": "",
+    "showImageOnly": false,
+    "title": "TRUY CẬP ĐÃ BỊ CHẶN",
+    "message": "Nội dung này bị hạn chế bởi quản trị viên UKA Security."
+  }
+}
