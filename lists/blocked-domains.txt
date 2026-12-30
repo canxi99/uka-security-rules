@@ -1,0 +1,4 @@
+# Danh sách tên miền chặn thêm (mỗi dòng 1 tên miền, dòng bắt đầu bằng # là ghi chú)
+# Ví dụ:
+# tiktok.com
+# example-game.vn
