@@ -1,5 +1,5 @@
 {
-  "version": 1.3,
+  "version": 1.4,
   "updatedAt": "2026-12-30",
   "lists": {
     "blockedDomains": "lists/blocked-domains.txt",
@@ -11,9 +11,9 @@
     "mode": "image_and_redirect",
     "imageUrl": "assets/warning.png",
     "redirectUrl": "https://uka.edu.vn/",
-    "redirectDelaySeconds": 3,
+    "redirectDelaySeconds": 5,
     "showImageOnly": false,
-    "title": "TRUY CẬP ĐÃ BỊ CHẶN",
+    "title": "HỌC CHỨ KHÔNG CHƠI",
     "message": "Nội dung này bị hạn chế bởi quản trị viên UKA Security."
   }
 }
