@@ -1,0 +1,4 @@
+# Danh sách trang web ngoại lệ (luôn cho phép truy cập)
+# Ví dụ:
+# hocmai.vn
+# olm.vn
